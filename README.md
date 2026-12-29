@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="vehicle_price_prediction — Project Banner" />
+</p>
+
 # Vehicle Price Prediction (Random Forest)
 
 ## Detailed Summary
